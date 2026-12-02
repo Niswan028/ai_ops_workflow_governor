@@ -6150,5 +6150,29 @@
     "ttfb_ms": "13",
     "severity": "critical",
     "message": "Page /featured is POOR \u2014 load=3249ms, ttfb=13ms"
+  },
+  {
+    "timestamp": "2026-12-02T01:30:04.945929+00:00",
+    "page": "/",
+    "load_time_ms": "3382",
+    "ttfb_ms": "73",
+    "severity": "critical",
+    "message": "Page / is POOR \u2014 load=3382ms, ttfb=73ms"
+  },
+  {
+    "timestamp": "2026-12-02T01:30:04.945948+00:00",
+    "page": "/explore",
+    "load_time_ms": "3357",
+    "ttfb_ms": "20",
+    "severity": "critical",
+    "message": "Page /explore is POOR \u2014 load=3357ms, ttfb=20ms"
+  },
+  {
+    "timestamp": "2026-12-02T01:30:04.945952+00:00",
+    "page": "/featured",
+    "load_time_ms": "3316",
+    "ttfb_ms": "20",
+    "severity": "critical",
+    "message": "Page /featured is POOR \u2014 load=3316ms, ttfb=20ms"
   }
 ]
