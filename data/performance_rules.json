@@ -5,10 +5,10 @@
       "action_type": "prefetch_critical_assets",
       "critical_assets": [
         "https://hashnode.com/_next/static/immutable/chunks/1nopyo759gnh0.css",
-        "https://hashnode.com/_next/static/immutable/chunks/1qp7sy3j-cth-.css",
         "https://hashnode.com/_next/static/immutable/chunks/27t0zkpxj85rl.js",
-        "https://hashnode.com/_next/static/immutable/chunks/2-r62iuen8rfe.js",
-        "https://hashnode.com/_next/static/immutable/chunks/3b4xc8upo929-.js"
+        "https://hashnode.com/_next/static/immutable/chunks/1qp7sy3j-cth-.css",
+        "https://hashnode.com/_next/static/immutable/chunks/35dfx5mkh_962.js",
+        "https://hashnode.com/_next/static/immutable/chunks/3udpzy2sh6pym.js"
       ],
       "estimated_load_time_reduction_ms": 400
     },
